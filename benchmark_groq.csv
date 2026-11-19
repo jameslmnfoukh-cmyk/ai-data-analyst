@@ -1,0 +1,5 @@
+fichier,statut,requetes_ok,retries,echecs,secondes
+communes-france-2026.parquet,ok,3,0,0,38.3
+decp-2026.json,ok,2,0,0,61.6
+meal.db,ok,3,0,0,75.5
+retail_data.db,ok,3,0,0,27.1
