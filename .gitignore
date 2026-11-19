@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+data/
+*.parquet
+*.sqlite
+.ipynb_checkpoints/
+benchmark.csv

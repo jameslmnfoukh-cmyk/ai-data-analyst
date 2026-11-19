@@ -1,0 +1,17 @@
+pandas
+numpy
+openpyxl
+pyarrow
+duckdb
+plotly
+matplotlib
+seaborn
+scikit-learn
+jupyter
+streamlit
+fastmcp
+ollama
+groq
+python-dotenv
+sqlglot
+pytest
